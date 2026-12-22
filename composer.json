@@ -1,0 +1,43 @@
+{
+    "name": "chekit/chekit-php",
+    "description": "PHP client for the Chekit API: Armenian fiscal receipts (SRC e-HDM) for online stores.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["chekit", "armenia", "fiscal", "receipt", "src", "e-hdm", "hdm", "emark"],
+    "homepage": "https://docs.chekit.am",
+    "support": {
+        "docs": "https://docs.chekit.am",
+        "email": "support@chekit.am"
+    },
+    "authors": [
+        { "name": "RD Projects", "homepage": "https://chekit.am" }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "ext-json": "*",
+        "nyholm/psr7": "^1.8",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "suggest": {
+        "ext-curl": "Needed by the built-in HTTP client. Not needed when you pass your own PSR-18 client.",
+        "guzzlehttp/guzzle": "A PSR-18 client you can pass as the http_client option."
+    },
+    "autoload": {
+        "psr-4": { "Chekit\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Chekit\\Tests\\": "tests/" }
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": { "php": "7.4.33" }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
